@@ -13,8 +13,7 @@
 AI Researcher specializing in generative modeling (transformers, diffusion) and
 large-scale distributed training, applying deep learning to physics-based simulation.
 
-Currently researching aerodynamic and fluid-dynamics applications at **UPM**,
-scaling training to **1,000+ GPUs** at the **Barcelona Supercomputing Centre**.
+Currently researching aerodynamic and fluid-dynamics applications at **UPM**
 
 <br/>
 
